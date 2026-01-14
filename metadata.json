@@ -1,0 +1,5 @@
+{
+  "name": "상품 관리 > 상품 등록 디자인 변경 260113",
+  "description": "A specialized admin interface for managing different types of products (General, Package, etc.) with a type-specific navigation and registration flow.",
+  "requestFramePermissions": []
+}
